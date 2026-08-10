@@ -1,0 +1,12 @@
+A       ____ ____ ‾‾‾‾ ‾‾‾‾
+B       ______ ‾‾‾‾ ______ ‾‾‾‾
+Cin     __ ‾‾ __ ‾‾ __ ‾‾ __ ‾‾
+Sum     __ ‾‾ ‾‾ __ ‾‾ __ __ ‾‾
+Cout    ______ ______ ‾‾ ‾‾ ‾‾📁 full-adder-verilog
+│
+├── 📄 README.md
+├── 📄 full_adder.v
+├── 📄 full_adder_tb.v
+│
+└── 📁 simulation
+     └── 🖼️ waveform.png
